@@ -14,3 +14,6 @@ plugins:
 
 exclude:
   - README.md
+
+webmaster_verifications:
+  google: xQhP0Fu7Ce_vvkIdlwSDJC4C3X_H9-jV9dnp-UlfE8Q
