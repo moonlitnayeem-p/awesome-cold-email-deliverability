@@ -1,0 +1,16 @@
+title: Cold Email Deliverability Notes
+description: Practical notes on domains, DNS, warmup and sending limits for cold email, and what to check when it lands in spam.
+author: Saurav Singh
+url: "https://senderops.github.io"
+baseurl: "/awesome-cold-email-deliverability"
+repo: "https://github.com/senderops/awesome-cold-email-deliverability"
+
+# Swap this for your affiliate link once it's approved. Every TrulyInbox link on the site goes through /go/trulyinbox/
+trulyinbox_link: "https://www.trulyinbox.com/"
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+exclude:
+  - README.md
