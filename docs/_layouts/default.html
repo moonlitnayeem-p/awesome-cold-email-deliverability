@@ -10,9 +10,10 @@
 <header>
   <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
   <nav>
-    <a href="{{ '/' | relative_url }}">Guides</a>
-    <a href="{{ site.repo }}">Tool list</a>
+    <a href="{{ '/' | relative_url }}">Tool list</a>
+    <a href="{{ '/#guides' | relative_url }}">Guides</a>
     <a href="{{ '/about/' | relative_url }}">About</a>
+    <a href="{{ site.repo }}">GitHub</a>
   </nav>
 </header>
 <main>
@@ -21,7 +22,7 @@
 {{ content }}
 </main>
 <footer>
-  <p>Written by {{ site.author }}. TrulyInbox links on this site are affiliate links, so I may earn a commission if you sign up through them. Everything else is unaffiliated.</p>
+  <p>Written by {{ site.author }}. TrulyInbox, Saleshandy and Warmy links on this site are affiliate links, so I may earn a commission if you sign up through them. Everything else is unaffiliated.</p>
   <p>Spotted a mistake? <a href="{{ site.repo }}/issues">Open an issue</a>.</p>
 </footer>
 </body>

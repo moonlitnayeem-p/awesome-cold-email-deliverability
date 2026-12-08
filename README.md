@@ -34,10 +34,10 @@ For running sequences across many mailboxes, with sending limits and rotation.
 Warmup tools send emails between real inboxes so a new mailbox builds a normal sending history before you use it for outreach. I keep it running at a low level after campaigns start too.
 
 - [TrulyInbox](https://trulyinbox.com/?ref=senderops) - Warmup network of 50,000+ real inboxes. Connect unlimited mailboxes on paid plans. Priced by daily warmup volume instead of per mailbox, so it gets cheaper per mailbox the more you connect.
+- [Warmy](https://warmy.io?fpr=saurav-20cd13&fp_sid=senderop) - Warmup network of 1M+ real mailboxes across Google Workspace, Microsoft 365 and consumer inboxes. Topic-based warmup emails in 30+ languages. Shows inbox placement by provider, and recommends launching a mailbox once placement reaches 85-90%.
 - [lemwarm](https://www.lemlist.com/product/deliverability/deliverability-setup) - lemlist's warmup.
 - [MailReach](https://www.mailreach.co/) - Also has a spam test.
 - [Warmup Inbox](https://www.warmupinbox.com/)
-- [Warmy](https://warmy.io?fpr=saurav-20cd13&fp_sid=senderop) - Warmup network of 1M+ real mailboxes across Google Workspace, Microsoft 365 and consumer inboxes. Topic-based warmup emails in 30+ languages. Shows inbox placement by provider, and recommends launching a mailbox once placement reaches 85-90%.
 
 ## Sender requirements
 
