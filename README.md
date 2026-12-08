@@ -103,7 +103,7 @@ Bounces hurt a new domain fast. Verify every list before it goes into a sequence
 
 For running sequences across many mailboxes, with sending limits and rotation.
 
-- [Saleshandy](https://www.saleshandy.com/)
+- [Saleshandy](https://www.saleshandy.com/?via=senderops)
 - [Instantly](https://instantly.ai/)
 - [Smartlead](https://www.smartlead.ai/)
 - [lemlist](https://www.lemlist.com/)
@@ -120,7 +120,7 @@ Written up on the site:
 
 ## Disclosure
 
-The TrulyInbox link above is an affiliate link, so I may earn a commission if you sign up through it. Nothing else here is affiliated or paid. If you think a listing is biased, open an issue.
+The TrulyInbox and Saleshandy links above are affiliate links, so I may earn a commission if you sign up through them. Nothing else here is affiliated or paid. If you think a listing is biased, open an issue.
 
 ## Contributing
 
