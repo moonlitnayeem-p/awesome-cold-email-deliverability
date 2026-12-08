@@ -11,7 +11,7 @@ Tools, docs and checks I use for setting up and running cold email infrastructur
 
 I only add things I've used or tested properly. If something is outdated or you know a better option, open an issue or a PR.
 
-Longer write-ups are on the [guide site](https://senderops.github.io/awesome-cold-email-deliverability/).
+Longer write-ups are in the [guides](#guides) further down.
 
 ## Contents
 
