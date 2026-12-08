@@ -8,21 +8,40 @@ Longer write-ups are on the [guide site](https://senderops.github.io/awesome-col
 
 ## Contents
 
+- [Cold email platforms](#cold-email-platforms)
+- [Email warmup and deliverability tools](#email-warmup-and-deliverability-tools)
 - [Sender requirements](#sender-requirements)
 - [SPF, DKIM and DMARC](#spf-dkim-and-dmarc)
 - [DNS and authentication checkers](#dns-and-authentication-checkers)
 - [DMARC reports](#dmarc-reports)
 - [Blocklists and reputation](#blocklists-and-reputation)
 - [Postmaster tools](#postmaster-tools)
-- [Warmup](#warmup)
 - [Inbox placement testing](#inbox-placement-testing)
 - [Email verification](#email-verification)
-- [Sending platforms](#sending-platforms)
 - [Guides](#guides)
+
+## Cold email platforms
+
+For running sequences across many mailboxes, with sending limits and rotation.
+
+- [Saleshandy](https://www.saleshandy.com/?via=senderops)
+- [Instantly](https://instantly.ai/)
+- [Smartlead](https://www.smartlead.ai/)
+- [lemlist](https://www.lemlist.com/)
+
+## Email warmup and deliverability tools
+
+Warmup tools send emails between real inboxes so a new mailbox builds a normal sending history before you use it for outreach. I keep it running at a low level after campaigns start too.
+
+- [TrulyInbox](https://senderops.github.io/awesome-cold-email-deliverability/go/trulyinbox/) - Warmup network of 50,000+ real inboxes. Connect unlimited mailboxes on paid plans. Priced by daily warmup volume instead of per mailbox, so it gets cheaper per mailbox the more you connect.
+- [lemwarm](https://www.lemlist.com/product/deliverability/deliverability-setup) - lemlist's warmup.
+- [MailReach](https://www.mailreach.co/) - Also has a spam test.
+- [Warmup Inbox](https://www.warmupinbox.com/)
+- [Warmy](https://www.warmy.io/)
 
 ## Sender requirements
 
-Read these first. Most "my emails go to spam" problems come back to one of them.
+Read these before you send anything. Most "my emails go to spam" problems come back to one of them.
 
 - [Gmail sender guidelines](https://support.google.com/mail/answer/81126) - Google's rules for sending to Gmail. The section for bulk senders (5,000+ messages a day) is where people get caught.
 - [Yahoo sender best practices](https://senders.yahooinc.com/best-practices/) - Close to Google's requirements. Read it once.
@@ -74,16 +93,6 @@ Read these first. Most "my emails go to spam" problems come back to one of them.
 - [Google Postmaster Tools](https://postmaster.google.com/) - Spam rate and domain reputation for mail going to Gmail. It only shows data once you send a fair volume to Gmail users.
 - [Microsoft SNDS](https://sendersupport.olc.protection.outlook.com/snds/) - Data for IPs you own. Not much use if you send through Google Workspace or Microsoft 365, since those are shared IPs.
 
-## Warmup
-
-Warmup tools send emails between real inboxes so a new mailbox builds a normal sending history before you use it for outreach. I keep it running at a low level after campaigns start too.
-
-- [TrulyInbox](https://senderops.github.io/awesome-cold-email-deliverability/go/trulyinbox/) - Warmup network of 50,000+ real inboxes. Connect unlimited mailboxes on paid plans. Priced by daily warmup volume instead of per mailbox, so it gets cheaper per mailbox the more you connect.
-- [lemwarm](https://www.lemlist.com/product/deliverability/deliverability-setup) - lemlist's warmup.
-- [MailReach](https://www.mailreach.co/) - Also has a spam test.
-- [Warmup Inbox](https://www.warmupinbox.com/)
-- [Warmy](https://www.warmy.io/)
-
 ## Inbox placement testing
 
 - [mail-tester](https://www.mail-tester.com/) - Send one email, get a score with a breakdown. A few free tests a day.
@@ -98,15 +107,6 @@ Bounces hurt a new domain fast. Verify every list before it goes into a sequence
 - [ZeroBounce](https://www.zerobounce.net/)
 - [MillionVerifier](https://www.millionverifier.com/) - Cheap at higher volumes.
 - [Bouncer](https://www.usebouncer.com/)
-
-## Sending platforms
-
-For running sequences across many mailboxes, with sending limits and rotation.
-
-- [Saleshandy](https://www.saleshandy.com/?via=senderops)
-- [Instantly](https://instantly.ai/)
-- [Smartlead](https://www.smartlead.ai/)
-- [lemlist](https://www.lemlist.com/)
 
 ## Guides
 
