@@ -37,7 +37,7 @@ Warmup tools send emails between real inboxes so a new mailbox builds a normal s
 - [lemwarm](https://www.lemlist.com/product/deliverability/deliverability-setup) - lemlist's warmup.
 - [MailReach](https://www.mailreach.co/) - Also has a spam test.
 - [Warmup Inbox](https://www.warmupinbox.com/)
-- [Warmy](https://warmy.io?fpr=saurav-20cd13&fp_sid=senderop)
+- [Warmy](https://warmy.io?fpr=saurav-20cd13&fp_sid=senderop) - Warmup network of 1M+ real mailboxes across Google Workspace, Microsoft 365 and consumer inboxes. Topic-based warmup emails in 30+ languages. Shows inbox placement by provider, and recommends launching a mailbox once placement reaches 85-90%.
 
 ## Sender requirements
 
