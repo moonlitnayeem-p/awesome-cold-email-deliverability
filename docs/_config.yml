@@ -5,8 +5,8 @@ url: "https://senderops.github.io"
 baseurl: "/awesome-cold-email-deliverability"
 repo: "https://github.com/senderops/awesome-cold-email-deliverability"
 
-# Swap this for your affiliate link once it's approved. Every TrulyInbox link on the site goes through /go/trulyinbox/
-trulyinbox_link: "https://www.trulyinbox.com/"
+Every TrulyInbox link on the site goes through /go/trulyinbox/
+trulyinbox_link: "https://trulyinbox.com/?ref=senderops"
 
 plugins:
   - jekyll-sitemap
