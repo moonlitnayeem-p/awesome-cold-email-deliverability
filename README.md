@@ -37,7 +37,7 @@ Warmup tools send emails between real inboxes so a new mailbox builds a normal s
 - [lemwarm](https://www.lemlist.com/product/deliverability/deliverability-setup) - lemlist's warmup.
 - [MailReach](https://www.mailreach.co/) - Also has a spam test.
 - [Warmup Inbox](https://www.warmupinbox.com/)
-- [Warmy](https://www.warmy.io/)
+- [Warmy](https://warmy.io?fpr=saurav-20cd13&fp_sid=senderop)
 
 ## Sender requirements
 
@@ -120,7 +120,7 @@ Written up on the site:
 
 ## Disclosure
 
-The TrulyInbox and Saleshandy links above are affiliate links, so I may earn a commission if you sign up through them. Nothing else here is affiliated or paid. If you think a listing is biased, open an issue.
+The TrulyInbox, Saleshandy and Warmy links above are affiliate links, so I may earn a commission if you sign up through them. Nothing else here is affiliated or paid. If you think a listing is biased, open an issue.
 
 ## Contributing
 
